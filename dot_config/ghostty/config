@@ -18,8 +18,13 @@ window-inherit-working-directory = true
 # Keybinds
 ###
 
+# Split + auto-resize in one keypress (chained actions, Ghostty 1.3.0+)
 keybind = cmd+shift+h=new_split:down
+keybind = chain=resize_split:up,250
 keybind = cmd+shift+v=new_split:right
+keybind = chain=resize_split:left,250
+
+# Manual resize nudge
 keybind = ctrl+`=resize_split:down,250
 
 keybind = ctrl+shift+h=goto_split:left
@@ -27,7 +32,23 @@ keybind = ctrl+shift+l=goto_split:right
 keybind = ctrl+shift+j=goto_split:down
 keybind = ctrl+shift+k=goto_split:up
 
-# keybind = unconsumed:ctrl+j=goto_split:down
-# keybind = unconsumed:ctrl+k=goto_split:up
+keybind = unconsumed:ctrl+j=goto_split:down
+keybind = unconsumed:ctrl+k=goto_split:up
+keybind = unconsumed:ctrl+h=goto_split:left
+keybind = unconsumed:ctrl+l=goto_split:right
+
+keybind = cmd+shift+w=close_tab
+
+# Rename the current tab via a pop-up prompt (persists across splits/focus)
+keybind = cmd+shift+i=prompt_tab_title
 
 keybind = global:cmd+grave_accent=toggle_quick_terminal
+
+# Disable Ghostty built-in tab title shell integration
+# https://ghostty.org/docs/config/reference#shell-integration-features
+shell-integration-features = no-title
+
+
+# Shaders
+# custom-shader = ./shaders/sparks.glsl
+# custom-shader = /Users/jdelgado/projects/personal/ghostty-shaders/cursor_blaze.glsl
