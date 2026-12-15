@@ -34,7 +34,7 @@ brew list ripgrep                    >/dev/null || $brewinstall ripgrep
 brew list starship                   >/dev/null || $brewinstall starship
 brew list tmux                       >/dev/null || $brewinstall tmux
 brew list wget                       >/dev/null || $brewinstall wget
-brew list youtube-dl                 >/dev/null || $brewinstall youtube-dl
+# brew list youtube-dl                 >/dev/null || $brewinstall youtube-dl
 
 ###
 # Languages
