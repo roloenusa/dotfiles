@@ -22,4 +22,7 @@ cp $(chezmoi source-path)/preferences/vscode_settings.json $HOME/Library/Applica
 # Setup projects folder:
 mkdir -p $HOME/projects/personal
 
+# Setup Rust and Cargo
+curl https://sh.rustup.rs -sSf | sh
+
 echo "Mac configurations may require a system restart"
