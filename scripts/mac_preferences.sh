@@ -16,6 +16,7 @@ defaults write com.apple.AppleMultitouchTrackpad Clicking -bool true
 defaults write -g com.apple.swipescrolldirection -bool NO
 
 # Setup the preferences for vscode
+mkdir -p $HOME/Library/Application\ Support/Code/User/
 cp $(chezmoi source-path)/preferences/vscode_settings.json $HOME/Library/Application\ Support/Code/User/settings.json
 
 # Setup projects folder:
